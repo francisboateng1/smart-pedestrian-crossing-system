@@ -56,3 +56,14 @@ It models a **traffic light system** with **pedestrian requests** and an **emerg
 ```bash
 git clone https://github.com/francisboateng1/smart-pedestrian-crossing.git
 cd smart-pedestrian-crossing
+
+## Program Output Preview
+
+##Normal Traffic Cycle
+![Program Screenshot](assets/normal-cycle.png)
+
+###Pedestrian Mode
+![Program Screenshot](assets/pedestrian-mode.png)
+
+### Emergency Override
+![Program Screenshot](assets/emergency-override.png)
